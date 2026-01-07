@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SnakeandLadder</id>
+    <version>1.0.0</version>
+    <authors>SnakeandLadder</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="bfbbc50b217ebd05480041cf3fa812b879ed8442" />
+    <dependencies>
+      <group targetFramework="net10.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\bin\Debug\net10.0\SnakeandLadder.runtimeconfig.json" target="lib\net10.0\SnakeandLadder.runtimeconfig.json" />
+    <file src="C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\bin\Debug\net10.0\SnakeandLadder.dll" target="lib\net10.0\SnakeandLadder.dll" />
+  </files>
+</package>

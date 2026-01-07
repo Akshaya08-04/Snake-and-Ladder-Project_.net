@@ -1,0 +1,15 @@
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\bin\Debug\net10.0\SnakeandLadder.exe
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\bin\Debug\net10.0\SnakeandLadder.deps.json
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\bin\Debug\net10.0\SnakeandLadder.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\bin\Debug\net10.0\SnakeandLadder.dll
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\bin\Debug\net10.0\SnakeandLadder.pdb
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\SnakeandLadder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\SnakeandLadder.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\SnakeandLadder.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\SnakeandLadder.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\SnakeandLadder.sourcelink.json
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\SnakeandLadder.dll
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\refint\SnakeandLadder.dll
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\SnakeandLadder.pdb
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\SnakeandLadder.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\capgemini_training\SnakeandLadder\SnakeandLadder\obj\Debug\net10.0\ref\SnakeandLadder.dll
